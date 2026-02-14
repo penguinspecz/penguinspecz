@@ -26,10 +26,3 @@
 
 ---
 
-### 🛠 Technologies I work with
-
-Kubernetes • Docker • GitHub Actions • Python • SQLite  
-Cloudflare Access • S3 publishing • Multi-worktree Git workflows
-
----
-

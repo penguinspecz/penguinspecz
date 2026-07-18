@@ -1,4 +1,4 @@
-# Howdy 🤠 I'm penguinspecz
+# Howdy 🤠 
 
 
 ---

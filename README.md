@@ -5,7 +5,7 @@
 
 ### What I'm building
 
-**[Role Gauge](https://github.com/penquinspecz/RoleGauge)** — a deterministic hiring intelligence engine.
+**[RoleGauge](https://github.com/penquinspecz/RoleGauge)** — a deterministic hiring intelligence engine.
 
 Three architectural bets that diverge from the market:
 

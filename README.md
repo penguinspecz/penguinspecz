@@ -15,7 +15,7 @@ Off the clock I build and run production systems on bare-metal Kubernetes I own 
 
 ### RoleGauge — deterministic hiring intelligence
 
-Tracks 1,862 companies' (scaling to 20k) job boards across 30 sectors and 9 ATS platforms. A core principle is something rare today: *no LLM at runtime, EVER.* You wouldn't want the same career question subjectively answered two different ways - we breathe that.
+Tracks 1,862 companies' (scaling to 20k, global companies but only focused on North America hirings right now) job boards across 30 sectors and 9 ATS platforms. A core principle is something rare today: *no LLM at runtime, EVER.* You wouldn't want the same career question subjectively answered two different ways - we breathe that.
 
 - **Governed, not scraped.** Every provider is under change control. A resolver chain (Wikidata → DBpedia → EDGAR → GitHub → Common Crawl) keeps careers URLs and ATS slugs current, and a healing engine recovers boards that rot out from under it. The result is a board-migration history nobody else publishes.
 - **Determinism enforced in Kubernetes, not in a test harness.** `PYTHONHASHSEED=0`, `TZ=UTC`, snapshot-mode scraping, and a replay-drift canary proving two runs of the same input agree.
